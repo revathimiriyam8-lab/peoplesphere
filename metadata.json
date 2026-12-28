@@ -1,0 +1,6 @@
+{
+  "name": "PeopleSphere",
+  "description": "Human resource management platform for employee records, recruitment, onboarding, attendance, leave, performance, training, payroll simulation, and workforce reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

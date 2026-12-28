@@ -1,0 +1,67 @@
+[
+  {
+    "id": "JOB-201",
+    "title": "Senior Security Engineer",
+    "departmentId": "DEPT-01",
+    "location": "Portland · Hybrid",
+    "employmentType": "Full time",
+    "openings": 1,
+    "salaryRange": "$142,000 to $168,000",
+    "status": "Open",
+    "postedDate": "2026-11-18",
+    "hiringManagerId": "EMP-1002",
+    "description": "Strengthen access controls, audit logging, and secure deployment reviews across platform services."
+  },
+  {
+    "id": "JOB-202",
+    "title": "HR Business Partner",
+    "departmentId": "DEPT-02",
+    "location": "Chicago · Hybrid",
+    "employmentType": "Full time",
+    "openings": 1,
+    "salaryRange": "$96,000 to $114,000",
+    "status": "Open",
+    "postedDate": "2026-11-26",
+    "hiringManagerId": "EMP-1001",
+    "description": "Partner with design and finance managers on career laddering, coaching, and retention planning."
+  },
+  {
+    "id": "JOB-203",
+    "title": "Content Designer",
+    "departmentId": "DEPT-03",
+    "location": "Remote · US",
+    "employmentType": "Full time",
+    "openings": 1,
+    "salaryRange": "$102,000 to $122,000",
+    "status": "Open",
+    "postedDate": "2026-12-02",
+    "hiringManagerId": "EMP-1004",
+    "description": "Shape clear product messaging, onboarding guides, and accessible interface copy standards."
+  },
+  {
+    "id": "JOB-204",
+    "title": "Support Engineer",
+    "departmentId": "DEPT-05",
+    "location": "Denver · Onsite",
+    "employmentType": "Full time",
+    "openings": 2,
+    "salaryRange": "$78,000 to $94,000",
+    "status": "Open",
+    "postedDate": "2026-12-05",
+    "hiringManagerId": "EMP-1008",
+    "description": "Resolve complex customer workflows and collaborate directly with engineering on defect triage."
+  },
+  {
+    "id": "JOB-205",
+    "title": "QA Analyst",
+    "departmentId": "DEPT-01",
+    "location": "Portland · Hybrid",
+    "employmentType": "Contract",
+    "openings": 1,
+    "salaryRange": "$82,000 to $98,000",
+    "status": "Paused",
+    "postedDate": "2026-10-29",
+    "hiringManagerId": "EMP-1003",
+    "description": "Verify regression suites and accessibility checks across quarterly product releases."
+  }
+]

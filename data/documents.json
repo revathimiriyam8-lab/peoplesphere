@@ -1,0 +1,80 @@
+[
+  {
+    "id": "DOC-901",
+    "title": "Employee Handbook 2026",
+    "category": "Handbook",
+    "employeeId": null,
+    "departmentId": null,
+    "accessLevel": "All Employees",
+    "fileName": "employee-handbook-2026.pdf",
+    "fileSizeKb": 1420,
+    "uploadedBy": "EMP-1001",
+    "uploadedAt": "2026-01-14",
+    "description": "Core workplace policies, holiday calendar, remote guidelines, and benefit summaries."
+  },
+  {
+    "id": "DOC-902",
+    "title": "Code of Conduct & Ethics Policy",
+    "category": "Policy",
+    "employeeId": null,
+    "departmentId": null,
+    "accessLevel": "All Employees",
+    "fileName": "code-of-conduct-v3.pdf",
+    "fileSizeKb": 486,
+    "uploadedBy": "EMP-1001",
+    "uploadedAt": "2026-03-08",
+    "description": "Expectations for respectful collaboration, conflict disclosure, and reporting channels."
+  },
+  {
+    "id": "DOC-903",
+    "title": "Manager Leave Approval Guidelines",
+    "category": "Policy",
+    "employeeId": null,
+    "departmentId": null,
+    "accessLevel": "Managers & HR",
+    "fileName": "manager-leave-guidelines.pdf",
+    "fileSizeKb": 312,
+    "uploadedBy": "EMP-1001",
+    "uploadedAt": "2026-05-19",
+    "description": "Coverage planning thresholds, response timelines, and carryover policy rules."
+  },
+  {
+    "id": "DOC-904",
+    "title": "Q4 2026 Payroll Reconciliation Summary",
+    "category": "Compliance",
+    "employeeId": null,
+    "departmentId": "DEPT-04",
+    "accessLevel": "HR & Admin Only",
+    "fileName": "q4-2026-payroll-reconciliation.csv",
+    "fileSizeKb": 218,
+    "uploadedBy": "EMP-1006",
+    "uploadedAt": "2026-12-20",
+    "description": "Simulated quarterly allowances, deductions, and estimated tax audit worksheet."
+  },
+  {
+    "id": "DOC-905",
+    "title": "Employment Agreement · Benito Rossi",
+    "category": "Contract",
+    "employeeId": "EMP-1014",
+    "departmentId": "DEPT-05",
+    "accessLevel": "HR & Admin Only",
+    "fileName": "agreement-benito-rossi.pdf",
+    "fileSizeKb": 645,
+    "uploadedBy": "EMP-1010",
+    "uploadedAt": "2026-12-14",
+    "description": "Countersigned full time employment agreement and start date addendum."
+  },
+  {
+    "id": "DOC-906",
+    "title": "Annual Tax Withholding Reference",
+    "category": "Tax Form",
+    "employeeId": null,
+    "departmentId": "DEPT-04",
+    "accessLevel": "Managers & HR",
+    "fileName": "tax-withholding-guide-2026.pdf",
+    "fileSizeKb": 528,
+    "uploadedBy": "EMP-1007",
+    "uploadedAt": "2026-02-02",
+    "description": "Internal reference for payroll simulation withholding brackets."
+  }
+]

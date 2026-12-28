@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "ATT-5001",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-14",
+    "checkIn": "08:48",
+    "checkOut": "17:06",
+    "hoursWorked": 7.8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5002",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-14",
+    "checkIn": "08:52",
+    "checkOut": "17:14",
+    "hoursWorked": 7.87,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5003",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-14",
+    "checkIn": "08:56",
+    "checkOut": "17:22",
+    "hoursWorked": 7.93,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5004",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-14",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5005",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-14",
+    "checkIn": "08:50",
+    "checkOut": "17:13",
+    "hoursWorked": 7.88,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5006",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-14",
+    "checkIn": "08:54",
+    "checkOut": "17:21",
+    "hoursWorked": 7.95,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5007",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-14",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5008",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-14",
+    "checkIn": "08:48",
+    "checkOut": "17:12",
+    "hoursWorked": 7.9,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5009",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-14",
+    "checkIn": "08:52",
+    "checkOut": "17:20",
+    "hoursWorked": 7.97,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5010",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-14",
+    "checkIn": "08:56",
+    "checkOut": "17:28",
+    "hoursWorked": 8.03,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5011",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-14",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5012",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-14",
+    "checkIn": "08:50",
+    "checkOut": "17:19",
+    "hoursWorked": 7.98,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5013",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-14",
+    "checkIn": "08:54",
+    "checkOut": "17:27",
+    "hoursWorked": 8.05,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5014",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-14",
+    "checkIn": "08:58",
+    "checkOut": "17:10",
+    "hoursWorked": 7.7,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5015",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-14",
+    "checkIn": "08:51",
+    "checkOut": "17:25",
+    "hoursWorked": 8.07,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5016",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-15",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "Absent",
+    "notes": "Unscheduled absence pending follow up"
+  },
+  {
+    "id": "ATT-5017",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-15",
+    "checkIn": "08:53",
+    "checkOut": "17:29",
+    "hoursWorked": 8.1,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5018",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-15",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5019",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-15",
+    "checkIn": "08:47",
+    "checkOut": "17:20",
+    "hoursWorked": 8.05,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5020",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-15",
+    "checkIn": "08:51",
+    "checkOut": "17:28",
+    "hoursWorked": 8.12,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5021",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-15",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5022",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-15",
+    "checkIn": "08:45",
+    "checkOut": "17:19",
+    "hoursWorked": 8.07,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5023",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-15",
+    "checkIn": "08:49",
+    "checkOut": "17:27",
+    "hoursWorked": 8.13,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5024",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-15",
+    "checkIn": "08:53",
+    "checkOut": "17:10",
+    "hoursWorked": 7.78,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5025",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-15",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5026",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-15",
+    "checkIn": "08:47",
+    "checkOut": "17:26",
+    "hoursWorked": 8.15,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5027",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-15",
+    "checkIn": "08:51",
+    "checkOut": "17:09",
+    "hoursWorked": 7.8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5028",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-15",
+    "checkIn": "08:55",
+    "checkOut": "17:17",
+    "hoursWorked": 7.87,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5029",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-15",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5030",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-15",
+    "checkIn": "08:52",
+    "checkOut": "17:15",
+    "hoursWorked": 7.88,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5031",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-16",
+    "checkIn": "08:50",
+    "checkOut": "17:11",
+    "hoursWorked": 7.85,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5032",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-16",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5033",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-16",
+    "checkIn": "08:58",
+    "checkOut": "17:27",
+    "hoursWorked": 7.98,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5034",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-16",
+    "checkIn": "08:48",
+    "checkOut": "17:10",
+    "hoursWorked": 7.87,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5035",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-16",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5036",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-16",
+    "checkIn": "08:56",
+    "checkOut": "17:26",
+    "hoursWorked": 8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5037",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-16",
+    "checkIn": "08:46",
+    "checkOut": "17:09",
+    "hoursWorked": 7.88,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5038",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-16",
+    "checkIn": "08:50",
+    "checkOut": "17:17",
+    "hoursWorked": 7.95,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5039",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-16",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5040",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-16",
+    "checkIn": "08:58",
+    "checkOut": "17:08",
+    "hoursWorked": 7.67,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5041",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-16",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "Absent",
+    "notes": "Unscheduled absence pending follow up"
+  },
+  {
+    "id": "ATT-5042",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-16",
+    "checkIn": "08:52",
+    "checkOut": "17:24",
+    "hoursWorked": 8.03,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5043",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-16",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5044",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-16",
+    "checkIn": "08:46",
+    "checkOut": "17:15",
+    "hoursWorked": 7.98,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5045",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-16",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5046",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-17",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5047",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-17",
+    "checkIn": "08:55",
+    "checkOut": "17:09",
+    "hoursWorked": 7.73,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5048",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-17",
+    "checkIn": "08:45",
+    "checkOut": "17:17",
+    "hoursWorked": 8.03,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5049",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-17",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5050",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-17",
+    "checkIn": "08:53",
+    "checkOut": "17:08",
+    "hoursWorked": 7.75,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5051",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-17",
+    "checkIn": "08:57",
+    "checkOut": "17:16",
+    "hoursWorked": 7.82,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5052",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-17",
+    "checkIn": "08:47",
+    "checkOut": "17:24",
+    "hoursWorked": 8.12,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5053",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-17",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5054",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-17",
+    "checkIn": "08:55",
+    "checkOut": "17:15",
+    "hoursWorked": 7.83,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5055",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-17",
+    "checkIn": "08:45",
+    "checkOut": "17:23",
+    "hoursWorked": 8.13,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5056",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-17",
+    "checkIn": "08:49",
+    "checkOut": "17:06",
+    "hoursWorked": 7.78,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5057",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-17",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5058",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-17",
+    "checkIn": "08:57",
+    "checkOut": "17:22",
+    "hoursWorked": 7.92,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5059",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-17",
+    "checkIn": "08:47",
+    "checkOut": "17:05",
+    "hoursWorked": 7.8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5060",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-17",
+    "checkIn": "08:54",
+    "checkOut": "17:20",
+    "hoursWorked": 7.93,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5061",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-18",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 7.9,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5062",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-18",
+    "checkIn": "08:56",
+    "checkOut": "17:24",
+    "hoursWorked": 7.97,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5063",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-18",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5064",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-18",
+    "checkIn": "08:50",
+    "checkOut": "17:15",
+    "hoursWorked": 7.92,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5065",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-18",
+    "checkIn": "08:54",
+    "checkOut": "17:23",
+    "hoursWorked": 7.98,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5066",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-18",
+    "checkIn": "08:58",
+    "checkOut": "17:06",
+    "hoursWorked": 7.63,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5067",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-18",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5068",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-18",
+    "checkIn": "08:52",
+    "checkOut": "17:22",
+    "hoursWorked": 8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5069",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-18",
+    "checkIn": "08:56",
+    "checkOut": "17:05",
+    "hoursWorked": 7.65,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5070",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-18",
+    "checkIn": "08:46",
+    "checkOut": "17:13",
+    "hoursWorked": 7.95,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5071",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-18",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "On Leave",
+    "notes": "Approved parental leave"
+  },
+  {
+    "id": "ATT-5072",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-18",
+    "checkIn": "08:54",
+    "checkOut": "17:29",
+    "hoursWorked": 8.08,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5073",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-18",
+    "checkIn": "08:58",
+    "checkOut": "17:12",
+    "hoursWorked": 7.73,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5074",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-18",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5075",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-18",
+    "checkIn": "08:55",
+    "checkOut": "17:10",
+    "hoursWorked": 7.75,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5076",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-21",
+    "checkIn": "08:53",
+    "checkOut": "17:06",
+    "hoursWorked": 7.72,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5077",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-21",
+    "checkIn": "08:57",
+    "checkOut": "17:14",
+    "hoursWorked": 7.78,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5078",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-21",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5079",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-21",
+    "checkIn": "08:51",
+    "checkOut": "17:05",
+    "hoursWorked": 7.73,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5080",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-21",
+    "checkIn": "08:55",
+    "checkOut": "17:13",
+    "hoursWorked": 7.8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5081",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-21",
+    "checkIn": "08:45",
+    "checkOut": "17:21",
+    "hoursWorked": 8.1,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5082",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-21",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5083",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-21",
+    "checkIn": "08:53",
+    "checkOut": "17:12",
+    "hoursWorked": 7.82,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5084",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-21",
+    "checkIn": "08:57",
+    "checkOut": "17:20",
+    "hoursWorked": 7.88,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5085",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-21",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5086",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-21",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "On Leave",
+    "notes": "Approved parental leave"
+  },
+  {
+    "id": "ATT-5087",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-21",
+    "checkIn": "08:55",
+    "checkOut": "17:19",
+    "hoursWorked": 7.9,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5088",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-21",
+    "checkIn": "08:45",
+    "checkOut": "17:27",
+    "hoursWorked": 8.2,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5089",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-21",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5090",
+    "employeeId": "EMP-1015",
+    "date": "2026-12-21",
+    "checkIn": "08:53",
+    "checkOut": "17:18",
+    "hoursWorked": 7.92,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5091",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-21",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "Absent",
+    "notes": "Unscheduled absence pending follow up"
+  },
+  {
+    "id": "ATT-5092",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-22",
+    "checkIn": "08:55",
+    "checkOut": "17:22",
+    "hoursWorked": 7.95,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5093",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-22",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5094",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-22",
+    "checkIn": "08:49",
+    "checkOut": "17:13",
+    "hoursWorked": 7.9,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5095",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-22",
+    "checkIn": "08:53",
+    "checkOut": "17:21",
+    "hoursWorked": 7.97,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5096",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-22",
+    "checkIn": "08:57",
+    "checkOut": "17:29",
+    "hoursWorked": 8.03,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5097",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-22",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5098",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-22",
+    "checkIn": "08:51",
+    "checkOut": "17:20",
+    "hoursWorked": 7.98,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5099",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-22",
+    "checkIn": "08:55",
+    "checkOut": "17:28",
+    "hoursWorked": 8.05,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5100",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-22",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5101",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-22",
+    "checkIn": "08:49",
+    "checkOut": "17:19",
+    "hoursWorked": 8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5102",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-22",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "On Leave",
+    "notes": "Approved parental leave"
+  },
+  {
+    "id": "ATT-5103",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-22",
+    "checkIn": "08:57",
+    "checkOut": "17:10",
+    "hoursWorked": 7.72,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5104",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-22",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5105",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-22",
+    "checkIn": "08:51",
+    "checkOut": "17:26",
+    "hoursWorked": 8.08,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5106",
+    "employeeId": "EMP-1015",
+    "date": "2026-12-22",
+    "checkIn": "08:55",
+    "checkOut": "17:09",
+    "hoursWorked": 7.73,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5107",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-22",
+    "checkIn": "08:45",
+    "checkOut": "17:17",
+    "hoursWorked": 8.03,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5108",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-23",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5109",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-23",
+    "checkIn": "08:47",
+    "checkOut": "17:21",
+    "hoursWorked": 8.07,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5110",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-23",
+    "checkIn": "08:51",
+    "checkOut": "17:29",
+    "hoursWorked": 8.13,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5111",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-23",
+    "checkIn": "08:55",
+    "checkOut": "17:12",
+    "hoursWorked": 7.78,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5112",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-23",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5113",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-23",
+    "checkIn": "08:49",
+    "checkOut": "17:28",
+    "hoursWorked": 8.15,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5114",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-23",
+    "checkIn": "08:53",
+    "checkOut": "17:11",
+    "hoursWorked": 7.8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5115",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-23",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5116",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-23",
+    "checkIn": "08:47",
+    "checkOut": "17:27",
+    "hoursWorked": 8.17,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5117",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-23",
+    "checkIn": "08:51",
+    "checkOut": "17:10",
+    "hoursWorked": 7.82,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5118",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-23",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "On Leave",
+    "notes": "Approved parental leave"
+  },
+  {
+    "id": "ATT-5119",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-23",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5120",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-23",
+    "checkIn": "08:49",
+    "checkOut": "17:09",
+    "hoursWorked": 7.83,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5121",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-23",
+    "checkIn": "08:53",
+    "checkOut": "17:17",
+    "hoursWorked": 7.9,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5122",
+    "employeeId": "EMP-1015",
+    "date": "2026-12-23",
+    "checkIn": "08:57",
+    "checkOut": "17:25",
+    "hoursWorked": 7.97,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5123",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-23",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5124",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-24",
+    "checkIn": "08:45",
+    "checkOut": "17:29",
+    "hoursWorked": 8.23,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5125",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-24",
+    "checkIn": "08:49",
+    "checkOut": "17:12",
+    "hoursWorked": 7.88,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5126",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-24",
+    "checkIn": "08:53",
+    "checkOut": "17:20",
+    "hoursWorked": 7.95,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5127",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-24",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5128",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-24",
+    "checkIn": "08:47",
+    "checkOut": "17:11",
+    "hoursWorked": 7.9,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5129",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-24",
+    "checkIn": "08:51",
+    "checkOut": "17:19",
+    "hoursWorked": 7.97,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5130",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-24",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5131",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-24",
+    "checkIn": "08:45",
+    "checkOut": "17:10",
+    "hoursWorked": 7.92,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5132",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-24",
+    "checkIn": "08:49",
+    "checkOut": "17:18",
+    "hoursWorked": 7.98,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5133",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-24",
+    "checkIn": "08:53",
+    "checkOut": "17:26",
+    "hoursWorked": 8.05,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5134",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-24",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "On Leave",
+    "notes": "Approved parental leave"
+  },
+  {
+    "id": "ATT-5135",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-24",
+    "checkIn": "08:47",
+    "checkOut": "17:17",
+    "hoursWorked": 8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5136",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-24",
+    "checkIn": "08:51",
+    "checkOut": "17:25",
+    "hoursWorked": 8.07,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5137",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-24",
+    "checkIn": "08:55",
+    "checkOut": "17:08",
+    "hoursWorked": 7.72,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5138",
+    "employeeId": "EMP-1015",
+    "date": "2026-12-24",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5139",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-24",
+    "checkIn": "08:49",
+    "checkOut": "17:24",
+    "hoursWorked": 8.08,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5140",
+    "employeeId": "EMP-1001",
+    "date": "2026-12-27",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5141",
+    "employeeId": "EMP-1002",
+    "date": "2026-12-27",
+    "checkIn": "08:51",
+    "checkOut": "17:28",
+    "hoursWorked": 8.12,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5142",
+    "employeeId": "EMP-1003",
+    "date": "2026-12-27",
+    "checkIn": "08:55",
+    "checkOut": "17:11",
+    "hoursWorked": 7.77,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5143",
+    "employeeId": "EMP-1004",
+    "date": "2026-12-27",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5144",
+    "employeeId": "EMP-1005",
+    "date": "2026-12-27",
+    "checkIn": "08:49",
+    "checkOut": "17:27",
+    "hoursWorked": 8.13,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5145",
+    "employeeId": "EMP-1006",
+    "date": "2026-12-27",
+    "checkIn": "08:53",
+    "checkOut": "17:10",
+    "hoursWorked": 7.78,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5146",
+    "employeeId": "EMP-1007",
+    "date": "2026-12-27",
+    "checkIn": "08:57",
+    "checkOut": "17:18",
+    "hoursWorked": 7.85,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5147",
+    "employeeId": "EMP-1008",
+    "date": "2026-12-27",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5148",
+    "employeeId": "EMP-1009",
+    "date": "2026-12-27",
+    "checkIn": "08:51",
+    "checkOut": "17:09",
+    "hoursWorked": 7.8,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5149",
+    "employeeId": "EMP-1010",
+    "date": "2026-12-27",
+    "checkIn": "08:55",
+    "checkOut": "17:17",
+    "hoursWorked": 7.87,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5150",
+    "employeeId": "EMP-1011",
+    "date": "2026-12-27",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0,
+    "status": "On Leave",
+    "notes": "Approved parental leave"
+  },
+  {
+    "id": "ATT-5151",
+    "employeeId": "EMP-1012",
+    "date": "2026-12-27",
+    "checkIn": "09:34",
+    "checkOut": "17:58",
+    "hoursWorked": 8.4,
+    "status": "Late",
+    "notes": "Transit delay reported"
+  },
+  {
+    "id": "ATT-5152",
+    "employeeId": "EMP-1013",
+    "date": "2026-12-27",
+    "checkIn": "08:53",
+    "checkOut": "17:16",
+    "hoursWorked": 7.88,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5153",
+    "employeeId": "EMP-1014",
+    "date": "2026-12-27",
+    "checkIn": "08:57",
+    "checkOut": "17:24",
+    "hoursWorked": 7.95,
+    "status": "Present",
+    "notes": ""
+  },
+  {
+    "id": "ATT-5154",
+    "employeeId": "EMP-1015",
+    "date": "2026-12-27",
+    "checkIn": "08:52",
+    "checkOut": "17:16",
+    "hoursWorked": 8.4,
+    "status": "Remote",
+    "notes": "Approved remote day"
+  },
+  {
+    "id": "ATT-5155",
+    "employeeId": "EMP-1016",
+    "date": "2026-12-27",
+    "checkIn": "08:51",
+    "checkOut": "17:15",
+    "hoursWorked": 7.9,
+    "status": "Present",
+    "notes": ""
+  }
+]

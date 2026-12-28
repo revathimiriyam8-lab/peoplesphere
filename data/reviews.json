@@ -1,0 +1,146 @@
+[
+  {
+    "id": "REV-701",
+    "employeeId": "EMP-1003",
+    "reviewerId": "EMP-1002",
+    "cycle": "Q4 2026",
+    "overallRating": 4.6,
+    "criteria": {
+      "execution": 4.8,
+      "collaboration": 4.5,
+      "communication": 4.4,
+      "growth": 4.7
+    },
+    "summary": "Delivered zero downtime migration across core scheduling APIs and mentored two engineers.",
+    "status": "Acknowledged",
+    "goals": [
+      {
+        "id": "G-1",
+        "title": "Reduce release rollback rate below 1.5%",
+        "progress": 100,
+        "status": "Completed"
+      },
+      {
+        "id": "G-2",
+        "title": "Publish internal security review checklist",
+        "progress": 84,
+        "status": "On Track"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "REV-702",
+    "employeeId": "EMP-1005",
+    "reviewerId": "EMP-1004",
+    "cycle": "Q4 2026",
+    "overallRating": 4.3,
+    "criteria": {
+      "execution": 4.4,
+      "collaboration": 4.6,
+      "communication": 4.2,
+      "growth": 4
+    },
+    "summary": "Elevated visual consistency across leave and payroll workflows with thorough usability tests.",
+    "status": "Submitted",
+    "goals": [
+      {
+        "id": "G-3",
+        "title": "Complete WCAG contrast audit on core forms",
+        "progress": 92,
+        "status": "On Track"
+      },
+      {
+        "id": "G-4",
+        "title": "Facilitate two cross team design critiques",
+        "progress": 100,
+        "status": "Completed"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "REV-703",
+    "employeeId": "EMP-1007",
+    "reviewerId": "EMP-1006",
+    "cycle": "Q4 2026",
+    "overallRating": 4.1,
+    "criteria": {
+      "execution": 4.5,
+      "collaboration": 3.9,
+      "communication": 4,
+      "growth": 4
+    },
+    "summary": "Consistent accuracy across monthly payroll runs and allowance reconciliations.",
+    "status": "Draft",
+    "goals": [
+      {
+        "id": "G-5",
+        "title": "Cut manual reconciliation steps by 25%",
+        "progress": 65,
+        "status": "On Track"
+      },
+      {
+        "id": "G-6",
+        "title": "Document statutory filing calendar",
+        "progress": 42,
+        "status": "At Risk"
+      }
+    ],
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "REV-704",
+    "employeeId": "EMP-1012",
+    "reviewerId": "EMP-1003",
+    "cycle": "Q4 2026",
+    "overallRating": 4.4,
+    "criteria": {
+      "execution": 4.5,
+      "collaboration": 4.3,
+      "communication": 4.4,
+      "growth": 4.5
+    },
+    "summary": "Quickly ramped on design token architecture and delivered responsive directory filters ahead of schedule.",
+    "status": "Acknowledged",
+    "goals": [
+      {
+        "id": "G-7",
+        "title": "Ship keyboard shortcuts across table views",
+        "progress": 100,
+        "status": "Completed"
+      },
+      {
+        "id": "G-8",
+        "title": "Lead one frontend accessibility workshop",
+        "progress": 78,
+        "status": "On Track"
+      }
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "REV-705",
+    "employeeId": "EMP-1010",
+    "reviewerId": "EMP-1001",
+    "cycle": "Q4 2026",
+    "overallRating": 4.5,
+    "criteria": {
+      "execution": 4.6,
+      "collaboration": 4.7,
+      "communication": 4.5,
+      "growth": 4.2
+    },
+    "summary": "Shortened median time to offer from 34 days to 26.5 days while improving candidate feedback scores.",
+    "status": "Submitted",
+    "goals": [
+      {
+        "id": "G-9",
+        "title": "Standardize scorecards for all open roles",
+        "progress": 95,
+        "status": "On Track"
+      }
+    ],
+    "updatedAt": "2026-12-18"
+  }
+]

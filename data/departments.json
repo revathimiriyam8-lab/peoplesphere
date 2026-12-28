@@ -1,0 +1,83 @@
+[
+  {
+    "id": "DEPT-01",
+    "name": "Engineering",
+    "code": "ENG",
+    "description": "Core product architecture, reliability engineering, and internal tooling.",
+    "managerId": "EMP-1002",
+    "budget": 1485000,
+    "location": "Portland",
+    "designations": [
+      "VP of Engineering",
+      "Staff Engineer",
+      "Senior Backend Engineer",
+      "Frontend Engineer",
+      "QA Analyst"
+    ],
+    "createdAt": "2024-02-12"
+  },
+  {
+    "id": "DEPT-02",
+    "name": "People Operations",
+    "code": "PPL",
+    "description": "Talent acquisition, employee relations, onboarding, learning, and compliance.",
+    "managerId": "EMP-1001",
+    "budget": 462000,
+    "location": "Portland",
+    "designations": [
+      "Head of People",
+      "Talent Acquisition Lead",
+      "HR Business Partner",
+      "People Coordinator"
+    ],
+    "createdAt": "2024-02-12"
+  },
+  {
+    "id": "DEPT-03",
+    "name": "Product Design",
+    "code": "DES",
+    "description": "Research, visual systems, interaction design, and accessibility standards.",
+    "managerId": "EMP-1004",
+    "budget": 528000,
+    "location": "Chicago",
+    "designations": [
+      "Design Director",
+      "Senior Product Designer",
+      "UX Researcher",
+      "Content Designer"
+    ],
+    "createdAt": "2024-03-04"
+  },
+  {
+    "id": "DEPT-04",
+    "name": "Finance & Legal",
+    "code": "FIN",
+    "description": "Budgeting, payroll reviews, vendor contracts, and statutory reporting.",
+    "managerId": "EMP-1006",
+    "budget": 495000,
+    "location": "Chicago",
+    "designations": [
+      "Finance Controller",
+      "Senior Accountant",
+      "Payroll Specialist",
+      "Legal Counsel"
+    ],
+    "createdAt": "2024-03-19"
+  },
+  {
+    "id": "DEPT-05",
+    "name": "Customer Operations",
+    "code": "OPS",
+    "description": "Client onboarding, renewal planning, technical support, and account health.",
+    "managerId": "EMP-1008",
+    "budget": 642000,
+    "location": "Denver",
+    "designations": [
+      "Director of Operations",
+      "Customer Success Lead",
+      "Implementation Specialist",
+      "Support Engineer"
+    ],
+    "createdAt": "2024-04-08"
+  }
+]

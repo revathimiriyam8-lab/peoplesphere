@@ -1,0 +1,162 @@
+[
+  {
+    "id": "CRS-801",
+    "title": "Workplace Privacy & Data Handling",
+    "category": "Compliance",
+    "instructor": "Rachel Goldstein",
+    "durationHours": 2.5,
+    "delivery": "Self Paced",
+    "mandatory": true,
+    "description": "Core responsibilities when reviewing personnel files, compensation summaries, and employee records.",
+    "enrollments": [
+      {
+        "employeeId": "EMP-1001",
+        "enrolledDate": "2026-10-01",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-10-08"
+      },
+      {
+        "employeeId": "EMP-1002",
+        "enrolledDate": "2026-10-01",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-10-12"
+      },
+      {
+        "employeeId": "EMP-1005",
+        "enrolledDate": "2026-10-01",
+        "progress": 70,
+        "status": "In Progress",
+        "completedDate": null
+      },
+      {
+        "employeeId": "EMP-1014",
+        "enrolledDate": "2026-12-14",
+        "progress": 35,
+        "status": "In Progress",
+        "completedDate": null
+      },
+      {
+        "employeeId": "EMP-1015",
+        "enrolledDate": "2026-12-21",
+        "progress": 0,
+        "status": "Enrolled",
+        "completedDate": null
+      }
+    ]
+  },
+  {
+    "id": "CRS-802",
+    "title": "Structured Interview Calibration",
+    "category": "Management",
+    "instructor": "Miriam Alvarez",
+    "durationHours": 3,
+    "delivery": "Workshop",
+    "mandatory": false,
+    "description": "Practical exercises for fair rubric scoring, inclusive questioning, and clear debrief notes.",
+    "enrollments": [
+      {
+        "employeeId": "EMP-1002",
+        "enrolledDate": "2026-10-15",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-10-29"
+      },
+      {
+        "employeeId": "EMP-1003",
+        "enrolledDate": "2026-10-15",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-11-04"
+      },
+      {
+        "employeeId": "EMP-1004",
+        "enrolledDate": "2026-11-02",
+        "progress": 80,
+        "status": "In Progress",
+        "completedDate": null
+      },
+      {
+        "employeeId": "EMP-1008",
+        "enrolledDate": "2026-11-02",
+        "progress": 60,
+        "status": "In Progress",
+        "completedDate": null
+      }
+    ]
+  },
+  {
+    "id": "CRS-803",
+    "title": "Accessible Interface Fundamentals",
+    "category": "Technical",
+    "instructor": "Hannah Lindqvist",
+    "durationHours": 4.5,
+    "delivery": "Live Cohort",
+    "mandatory": false,
+    "description": "Hands on patterns covering keyboard navigation, focus traps, contrast checks, and screen readers.",
+    "enrollments": [
+      {
+        "employeeId": "EMP-1005",
+        "enrolledDate": "2026-11-09",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-11-30"
+      },
+      {
+        "employeeId": "EMP-1012",
+        "enrolledDate": "2026-11-09",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-12-01"
+      },
+      {
+        "employeeId": "EMP-1013",
+        "enrolledDate": "2026-11-09",
+        "progress": 88,
+        "status": "In Progress",
+        "completedDate": null
+      }
+    ]
+  },
+  {
+    "id": "CRS-804",
+    "title": "Manager Coaching & Clear Feedback",
+    "category": "Leadership",
+    "instructor": "Nadia Okafor",
+    "durationHours": 3.5,
+    "delivery": "Live Cohort",
+    "mandatory": true,
+    "description": "Running calm one on one conversations, framing growth plans, and conducting quarterly reviews.",
+    "enrollments": [
+      {
+        "employeeId": "EMP-1002",
+        "enrolledDate": "2026-09-12",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-09-28"
+      },
+      {
+        "employeeId": "EMP-1004",
+        "enrolledDate": "2026-09-12",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-10-02"
+      },
+      {
+        "employeeId": "EMP-1006",
+        "enrolledDate": "2026-09-12",
+        "progress": 50,
+        "status": "In Progress",
+        "completedDate": null
+      },
+      {
+        "employeeId": "EMP-1008",
+        "enrolledDate": "2026-09-12",
+        "progress": 100,
+        "status": "Completed",
+        "completedDate": "2026-10-05"
+      }
+    ]
+  }
+]

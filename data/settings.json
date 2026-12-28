@@ -1,0 +1,61 @@
+{
+  "organizationName": "Harborline Collective",
+  "tagline": "People First. Work Better.",
+  "industry": "Software & Services",
+  "primaryLocation": "Portland, Oregon",
+  "currency": "USD",
+  "workweekHours": 40,
+  "annualLeaveDefault": 20,
+  "sickLeaveDefault": 10,
+  "personalLeaveDefault": 5,
+  "fiscalYearStart": "January",
+  "payrollDay": 28,
+  "dateFormat": "YYYY-MM-DD",
+  "rolesMatrix": [
+    {
+      "role": "admin",
+      "label": "Administrator",
+      "scope": "Organization wide",
+      "permissions": [
+        "Manage all records",
+        "Configure roles and settings",
+        "Approve leave and payroll",
+        "Create JSON backups"
+      ]
+    },
+    {
+      "role": "hr_manager",
+      "label": "HR Manager",
+      "scope": "Organization wide HR",
+      "permissions": [
+        "Manage employees and onboarding",
+        "Run recruitment pipeline",
+        "Approve leave requests",
+        "Export workforce reports"
+      ]
+    },
+    {
+      "role": "department_manager",
+      "label": "Department Manager",
+      "scope": "Assigned department",
+      "permissions": [
+        "View department roster",
+        "Approve department leave",
+        "Submit performance reviews",
+        "Monitor team attendance"
+      ]
+    },
+    {
+      "role": "employee",
+      "label": "Employee",
+      "scope": "Self service",
+      "permissions": [
+        "View personal profile",
+        "Check in and view attendance",
+        "Submit leave requests",
+        "Complete assigned training"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-27"
+}

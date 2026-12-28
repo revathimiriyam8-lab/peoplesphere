@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ONB-401",
+    "employeeId": "EMP-1014",
+    "startDate": "2026-12-14",
+    "mentorId": "EMP-1008",
+    "status": "In Progress",
+    "tasks": [
+      {
+        "id": "TSK-1",
+        "title": "Signed employment agreement uploaded",
+        "category": "Documents",
+        "dueDate": "2026-12-14",
+        "owner": "People Operations",
+        "completed": true,
+        "completedAt": "2026-12-14"
+      },
+      {
+        "id": "TSK-2",
+        "title": "Tax withholding and emergency contact form",
+        "category": "Documents",
+        "dueDate": "2026-12-16",
+        "owner": "Payroll Specialist",
+        "completed": true,
+        "completedAt": "2026-12-15"
+      },
+      {
+        "id": "TSK-3",
+        "title": "Laptop and hardware security key issued",
+        "category": "Equipment",
+        "dueDate": "2026-12-15",
+        "owner": "IT Support",
+        "completed": true,
+        "completedAt": "2026-12-15"
+      },
+      {
+        "id": "TSK-4",
+        "title": "Workspace SSO and customer queue access",
+        "category": "Access",
+        "dueDate": "2026-12-18",
+        "owner": "Engineering",
+        "completed": true,
+        "completedAt": "2026-12-17"
+      },
+      {
+        "id": "TSK-5",
+        "title": "Shadow three customer onboarding calls",
+        "category": "Orientation",
+        "dueDate": "2026-12-30",
+        "owner": "Claire Beaumont",
+        "completed": false,
+        "completedAt": null
+      },
+      {
+        "id": "TSK-6",
+        "title": "Complete security awareness workshop",
+        "category": "Orientation",
+        "dueDate": "2027-01-05",
+        "owner": "Benito Rossi",
+        "completed": false,
+        "completedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ONB-402",
+    "employeeId": "EMP-1015",
+    "startDate": "2026-12-21",
+    "mentorId": "EMP-1010",
+    "status": "In Progress",
+    "tasks": [
+      {
+        "id": "TSK-7",
+        "title": "Signed part time schedule confirmation",
+        "category": "Documents",
+        "dueDate": "2026-12-21",
+        "owner": "People Operations",
+        "completed": true,
+        "completedAt": "2026-12-21"
+      },
+      {
+        "id": "TSK-8",
+        "title": "Verify identity and compliance records",
+        "category": "Documents",
+        "dueDate": "2026-12-23",
+        "owner": "Nadia Okafor",
+        "completed": true,
+        "completedAt": "2026-12-22"
+      },
+      {
+        "id": "TSK-9",
+        "title": "Grant recruitment pipeline read access",
+        "category": "Access",
+        "dueDate": "2026-12-28",
+        "owner": "IT Support",
+        "completed": false,
+        "completedAt": null
+      },
+      {
+        "id": "TSK-10",
+        "title": "Welcome lunch and handbook walkthrough",
+        "category": "Orientation",
+        "dueDate": "2026-12-31",
+        "owner": "Miriam Alvarez",
+        "completed": false,
+        "completedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ONB-403",
+    "employeeId": "EMP-1013",
+    "startDate": "2025-04-07",
+    "mentorId": "EMP-1004",
+    "status": "Completed",
+    "tasks": [
+      {
+        "id": "TSK-11",
+        "title": "Signed employment agreement uploaded",
+        "category": "Documents",
+        "dueDate": "2025-04-07",
+        "owner": "People Operations",
+        "completed": true,
+        "completedAt": "2025-04-07"
+      },
+      {
+        "id": "TSK-12",
+        "title": "Research repository and design kit access",
+        "category": "Access",
+        "dueDate": "2025-04-09",
+        "owner": "Design Director",
+        "completed": true,
+        "completedAt": "2025-04-08"
+      },
+      {
+        "id": "TSK-13",
+        "title": "30 day stakeholder introduction session",
+        "category": "Orientation",
+        "dueDate": "2025-05-07",
+        "owner": "Hannah Lindqvist",
+        "completed": true,
+        "completedAt": "2025-05-05"
+      }
+    ]
+  }
+]
