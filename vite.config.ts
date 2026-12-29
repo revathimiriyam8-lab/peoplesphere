@@ -48,3 +48,4 @@ export default defineConfig(() => {
     },
   };
 });
+// Vite config part 1: plugin & asset pipeline
