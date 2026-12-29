@@ -55,3 +55,4 @@ startServer().catch((err) => {
   console.error('Failed to start PeopleSphere server:', err);
   process.exit(1);
 });
+// Blueprint PR #027: verified module slice
