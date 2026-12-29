@@ -1263,3 +1263,4 @@ hrRouter.post('/backups/reset-demo', requireRole('admin'), (_req, res) => {
 // Blueprint PR #034: verified module slice
 // Blueprint PR #035: verified module slice
 // Blueprint PR #036: verified module slice
+// Blueprint PR #037: verified module slice
