@@ -102,3 +102,4 @@ export interface StorageInfo {
   collections: { name: string; count: number; sizeBytes: number }[];
 }
 // Blueprint PR #025: verified module slice
+// Blueprint PR #026: verified module slice
