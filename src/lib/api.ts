@@ -67,3 +67,4 @@ export function formatRoleLabel(role: Role): string {
 export function csvExportUrl(dataset: 'employees' | 'attendance' | 'leaves' | 'payroll'): string {
   return `/api/exports/${dataset}`;
 }
+// Blueprint PR #042: verified module slice
