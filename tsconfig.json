@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    // Core TypeScript compiler configuration
     "target": "ES2022",
     "experimentalDecorators": true,
     "useDefineForClassFields": false,
