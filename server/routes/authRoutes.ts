@@ -305,3 +305,4 @@ authRouter.patch('/users/:id', requireRole('admin'), async (req: AuthenticatedRe
   await updateCollection('users', (curr) => curr.map((u) => (u.id === targetId ? updated : u)));
   res.json({ user: toSafeUser(updated) });
 });
+// Blueprint PR #047: verified module slice
