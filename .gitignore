@@ -7,3 +7,4 @@ coverage/
 .env*
 !.env.example
 # PeopleSphere ignore rules: build & dependency artifacts
+# PeopleSphere ignore rules: environment & local logs
