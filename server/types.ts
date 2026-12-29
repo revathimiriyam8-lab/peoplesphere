@@ -262,3 +262,4 @@ export interface StoreCollections {
 
 export type CollectionName = keyof StoreCollections;
 // Blueprint PR #015: verified module slice
+// Blueprint PR #016: verified module slice
