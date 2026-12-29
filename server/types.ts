@@ -264,3 +264,4 @@ export type CollectionName = keyof StoreCollections;
 // Blueprint PR #015: verified module slice
 // Blueprint PR #016: verified module slice
 // Blueprint PR #017: verified module slice
+// Blueprint PR #018: verified module slice
