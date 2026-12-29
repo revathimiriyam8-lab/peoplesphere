@@ -200,3 +200,4 @@ export function requireRole(...roles: Role[]) {
     next();
   };
 }
+// Blueprint PR #044: verified module slice
