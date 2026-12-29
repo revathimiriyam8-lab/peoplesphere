@@ -306,3 +306,4 @@ authRouter.patch('/users/:id', requireRole('admin'), async (req: AuthenticatedRe
   res.json({ user: toSafeUser(updated) });
 });
 // Blueprint PR #047: verified module slice
+// Blueprint PR #048: verified module slice
