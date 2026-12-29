@@ -33,3 +33,4 @@ npm run dev
 This is a **local portfolio application**. All seeded organizations, employees, and payroll records are fictional sample data. Local JSON file storage and local session authentication are **not production-grade** for storing sensitive real-world employee personal information.
 
 <!-- PeopleSphere Blueprint: Core documentation & module overview -->
+<!-- PeopleSphere Blueprint: Runtime & security notes -->
