@@ -403,3 +403,4 @@ Modes `Light` and `Dark`. Every value is an alias to a Core Color. The Dark colu
 | Overlay/xlg | Grayscale-Alpha/700-80 |
 
 An alias can't add opacity; it takes the target as it is. So the transparency lives in Core Colors (`Grayscale-Alpha`) and Overlay aliases it. Never put opacity on an overlay layer by hand.
+<!-- Blueprint PR #055: skill reference slice -->
