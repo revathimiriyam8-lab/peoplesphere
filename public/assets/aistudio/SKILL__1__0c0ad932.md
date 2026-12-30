@@ -477,3 +477,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 </details>
+<!-- Blueprint PR #060: skill reference slice -->
