@@ -1087,3 +1087,4 @@ export function buildInitialSeed(): StoreCollections {
     settings,
   };
 }
+// Blueprint PR #067: verified module slice
