@@ -341,3 +341,4 @@ export function BrandMark({ size = 28 }: { size?: number }) {
     </svg>
   );
 }
+// Blueprint PR #080: verified module slice
