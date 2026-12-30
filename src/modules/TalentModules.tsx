@@ -542,3 +542,4 @@ export function OnboardingModule({
     </div>
   );
 }
+// Blueprint PR #126: verified module slice
