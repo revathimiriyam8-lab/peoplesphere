@@ -554,3 +554,4 @@ export function LeaveModule({
 // Blueprint PR #134: verified module slice
 // Blueprint PR #135: verified module slice
 // Blueprint PR #136: verified module slice
+// Blueprint PR #137: verified module slice
