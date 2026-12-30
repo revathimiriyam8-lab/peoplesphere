@@ -880,3 +880,4 @@ export function SettingsModule({
     </div>
   );
 }
+// Blueprint PR #097: verified module slice
