@@ -550,3 +550,4 @@ export function LeaveModule({
     </div>
   );
 }
+// Blueprint PR #133: verified module slice
