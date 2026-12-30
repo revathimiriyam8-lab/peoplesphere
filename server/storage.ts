@@ -233,3 +233,4 @@ export function getDataDirectoryInfo(): { dataDir: string; collections: { name: 
     }),
   };
 }
+// Blueprint PR #051: verified module slice
