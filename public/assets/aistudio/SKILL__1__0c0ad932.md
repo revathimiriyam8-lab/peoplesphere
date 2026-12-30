@@ -483,3 +483,4 @@ SOFTWARE.
 <!-- Blueprint PR #063: skill reference slice -->
 <!-- Blueprint PR #064: skill reference slice -->
 <!-- Blueprint PR #065: skill reference slice -->
+<!-- Blueprint PR #066: skill reference slice -->
