@@ -567,3 +567,4 @@ export default function App() {
     </div>
   );
 }
+// Blueprint PR #141: verified module slice
