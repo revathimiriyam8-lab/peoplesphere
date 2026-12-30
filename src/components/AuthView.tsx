@@ -209,3 +209,4 @@ export function AuthView({ hasAdmin, initialMode, onBack, onSuccess }: AuthViewP
     </div>
   );
 }
+// Blueprint PR #085: verified module slice
