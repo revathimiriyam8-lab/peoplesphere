@@ -964,3 +964,4 @@ export function DepartmentsModule({
     </div>
   );
 }
+// Blueprint PR #109: verified module slice
