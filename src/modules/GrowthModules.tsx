@@ -417,3 +417,4 @@ export function TrainingModule({
     </div>
   );
 }
+// Blueprint PR #121: verified module slice
