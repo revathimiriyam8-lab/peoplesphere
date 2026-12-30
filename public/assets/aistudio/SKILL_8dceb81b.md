@@ -407,3 +407,4 @@ An alias can't add opacity; it takes the target as it is. So the transparency li
 <!-- Blueprint PR #056: skill reference slice -->
 <!-- Blueprint PR #057: skill reference slice -->
 <!-- Blueprint PR #058: skill reference slice -->
+<!-- Blueprint PR #059: skill reference slice -->
