@@ -679,3 +679,4 @@ export function LandingPage({
     </div>
   );
 }
+// Blueprint PR #088: verified module slice
